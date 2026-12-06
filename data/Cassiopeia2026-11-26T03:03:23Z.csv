@@ -1,16 +1,16 @@
-# Title: Cassiopeia
-# Target: Cassiopeia
-# Start time: 2026-11-26T03:01:00Z
-# End time: 2026-11-26T03:03:23Z
-# Chunks: 140608
-# Center frequency (Hz): 1420200000
-# Sample rate (per second): 2400000
-# FFT size: 2048
-# Gain (tenths of db): 280
-# Source latitude: 39.307
-# Source longitude: -76.811
-# Altitude degree: 67
-# Azimuth degree: 342
+# Title Cassiopeia
+# Target Cassiopeia
+# Start time 2026-11-26T03:01:00Z
+# End time 2026-11-26T03:03:23Z
+# Chunks 140608
+# Center frequency (Hz) 1420200000
+# Sample rate (per second) 2400000
+# FFT size 2048
+# Gain (tenths of db) 280
+# Source latitude 39.307
+# Source longitude -76.811
+# Altitude degree 67
+# Azimuth degree 342
 frequency(Hz),power
 1419000000.000,1.20389717
 1419001171.875,1.20082965

@@ -15,6 +15,16 @@ def get_csv_path(args) -> Path:
         raise RuntimeError(f"File not found: {csv_path}")
     return csv_path
 
+def read_header(csv_path) -> dict:
+    res = {}
+    with open(csv_path) as f:
+        for line in f:
+            if not line.startswith("#"):
+                break
+            line.strip()
+            line.lstrip()
+            
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv_path", nargs="?", type=Path)
@@ -45,7 +55,7 @@ def main():
     else:
         ax.set_title(f"{csv_path.stem} / {args.off_path.stem}")
 
-    out_path = csv_path.with_name(csv_path.stem + suffix + ".png")
+    out_path = Path("plots") / (csv_path.stem + suffix + ".png")
     ax.grid(True, alpha=0.4)
     fig.savefig(out_path, dpi=150, bbox_inches="tight")
     print(f"Saved {out_path}")

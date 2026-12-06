@@ -1,16 +1,16 @@
-# Title: peg_
-# Target: Pegasus
-# Start time: 2026-11-26T03:11:35Z
-# End time: 2026-11-26T03:13:58Z
-# Chunks: 140608
-# Center frequency (Hz): 1420200000
-# Sample rate (per second): 2400000
-# FFT size: 2048
-# Gain (tenths of db): 280
-# Source latitude: 39.307
-# Source longitude: -76.811
-# Altitude degree: 51
-# Azimuth degree: 256
+# Title peg_
+# Target Pegasus
+# Start time 2026-11-26T03:11:35Z
+# End time 2026-11-26T03:13:58Z
+# Chunks 140608
+# Center frequency (Hz) 1420200000
+# Sample rate (per second) 2400000
+# FFT size 2048
+# Gain (tenths of db) 280
+# Source latitude 39.307
+# Source longitude -76.811
+# Altitude degree 51
+# Azimuth degree 256
 frequency(Hz),power
 1419000000.000,1.11848851
 1419001171.875,1.11428231
