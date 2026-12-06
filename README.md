@@ -31,7 +31,7 @@ Dividing Cassiopeia (on the galactic plane) by Pegasus (off the plane) cancels t
 The excess is centered on the 21 cm rest frequency, is broad unlike the narrow RFI spikes, and the ratio is flat at 1.00 elsewhere.
 
 ## Next Steps
-Still need to run way more tests. I built a tripod version of the antenna but haven't tested it yet, so I'll be running a lot of tests on that in the coming weeks. Hopefully (at least) running analysis toward Perseus, Cygnus, and Aquila. I'm also adding an LSR correction to remove Earth's and the Sun's motion from the velocities, so my spectra can be compared directly with published hydrogen surveys.
+Still need to run way more tests. I built a tripod version of the antenna but haven't tested it yet, so I'll be running a lot of tests on that in the coming weeks. Hopefully (at least) running analysis toward Perseus, Cygnus, and Aquila. I'm also adding an LSR correction to remove Earth's and the Sun's motion from the velocities, so the spectra can be compared directly with published hydrogen surveys.
 
 ## Photos
 
